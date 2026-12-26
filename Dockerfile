@@ -1,0 +1,14 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+RUN pip install --no-cache-dir datasette
+
+COPY hcida_records.db /app/hcida_records.db
+COPY metadata.json /app/metadata.json
+
+RUN datasette inspect /app/hcida_records.db --inspect-file /app/inspect-data.json
+
+EXPOSE 8001
+
+CMD ["datasette", "serve", "/app/hcida_records.db", "-m", "/app/metadata.json", "--inspect-file", "/app/inspect-data.json", "--host", "0.0.0.0", "--port", "8001"]
