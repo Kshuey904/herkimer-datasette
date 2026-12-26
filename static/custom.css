@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;700&display=swap');
+
+:root {
+  --hr-black: #1a1a1a;
+  --hr-red: #c0392b;
+  --hr-cream: #f5f0e8;
+}
+
+body {
+  background-color: var(--hr-cream);
+  color: var(--hr-black);
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Top navigation bar & footer */
+nav.hd,
+header,
+.hd,
+footer.ft {
+  background-color: var(--hr-black) !important;
+  color: var(--hr-cream) !important;
+  border-bottom: 3px solid var(--hr-red);
+}
+
+footer.ft {
+  border-bottom: none;
+  border-top: 3px solid var(--hr-red);
+}
+
+nav.hd a,
+footer.ft a {
+  color: var(--hr-cream) !important;
+}
+
+/* Headings */
+h1, h2, h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 0.04em;
+  color: var(--hr-black);
+}
+
+/* Links & database accent bar */
+a {
+  color: var(--hr-red);
+}
+
+a:hover {
+  color: #96281b;
+}
+
+h2 {
+  border-left-color: var(--hr-red) !important;
+}
+
+/* Buttons */
+input[type="submit"],
+button {
+  background-color: var(--hr-red) !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 3px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+}
+
+input[type="submit"]:hover,
+button:hover {
+  background-color: #96281b !important;
+}
+
+/* Table headers */
+table.rows-and-columns th {
+  background-color: var(--hr-black);
+  color: var(--hr-cream);
+}
