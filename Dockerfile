@@ -2,7 +2,11 @@ FROM python:3.11-slim
 
 WORKDIR /app
 
-RUN pip install --no-cache-dir datasette
+RUN pip install --no-cache-dir datasette \
+    datasette-search-all \
+    datasette-copyable \
+    datasette-pretty-json \
+    datasette-render-markdown
 
 COPY hcida_records.db /app/hcida_records.db
 COPY metadata.json /app/metadata.json
