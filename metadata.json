@@ -2,8 +2,8 @@
   "title": "The Herkimer Record — Public Records Tracker",
   "description": "Searchable database of Herkimer County IDA filings, grants, and public records.",
   "source": "The Herkimer Record",
-  "source_url": "https://theherkimerrecord.org"
+  "source_url": "https://theherkimerrecord.org",
   "extra_css_urls": [
-  "/static/custom.css"
-],
+    "/static/custom.css"
+  ]
 }
